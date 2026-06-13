@@ -39,6 +39,8 @@ job-posting-analyzer/
 │   ├── sample_posting.pdf    # 예시용 더미 공고
 │   └── sample_analysis.md    # 분석 결과 예시
 └── comparison_table.csv      # 전체 공고 비교표
+
+
 ## 앞으로 추가하고 싶은 것
 - 전체 공고에서 각 역량이 몇 번 나오는지 집계해, 시장이 가장 많이 요구하는
   역량 확인하기
