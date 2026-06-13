@@ -1,0 +1,10 @@
+# 화이트리스트 방식 — 명시한 파일만 포함
+*
+!.gitignore
+!CLAUDE.md
+!공고비교표.csv
+!공고비교표.html
+!sample/
+!sample/**
+!.claude/
+!.claude/**
